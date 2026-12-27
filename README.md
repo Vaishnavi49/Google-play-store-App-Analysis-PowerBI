@@ -1,6 +1,6 @@
 # 📱 Google Play Store App Analytics
 
-<img width="1436" height="802" alt="image" src="https://github.com/user-attachments/assets/c8065754-ef6b-4509-9ce8-5e90ab8758b9" />
+<img width="1197" height="681" alt="Google Placestore Dashboard" src="https://github.com/user-attachments/assets/f71b7e53-13a7-44f8-bdbf-14fb55b88e54" />
 
 
 📌 Project Overview
